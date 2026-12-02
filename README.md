@@ -1,2 +1,14 @@
-# 6abd376cc042abf7a5e48b6b
-6abd376cc042abf7a5e48b6b
+# WA Sender Pro
+
+WA Sender Pro by Pi Soft Solutions.
+
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/6abd376cc042abf7a5e48b6b/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **WA Sender Pro** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/6abd376cc042abf7a5e48b6b/releases/latest) and reinstall.
